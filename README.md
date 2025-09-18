@@ -31,12 +31,6 @@ My personal portfolio built with React and Framer Motion animations.
 
 ---
 
-## 📊 GitHub Stats
-![Naman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Naman0504&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Naman0504&layout=compact&theme=radical)  
-
----
-
 ## 🌐 Connect with Me
 - 📧 Email: [namanmatiyara@gmail.com](mailto:namanmatiyara@gmail.com)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/naman-kumar-matiyara/)  
